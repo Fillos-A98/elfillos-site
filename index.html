@@ -4,7 +4,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Fill Hub</title>
+  <title>El Fill — Linux, Self-Hosting &amp; Projects</title>
+  <meta name="description" content="Explore my Hyprland setup, Telegram bots and Steam dashboard, and find me online.">
+  <meta name="theme-color" content="#17131C">
+  <link rel="icon" href="favicon.ico?v=5">
+  <link rel="canonical" href="https://elfillos.xyz/">
+
+  <meta property="og:title" content="El Fill — Linux, Self-Hosting &amp; Projects">
+  <meta property="og:description" content="Explore my Hyprland setup, Telegram bots and Steam dashboard, and find me online.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://elfillos.xyz/">
+  <meta property="og:image" content="https://elfillos.xyz/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="El Fill — Steam Player, Linux Enthusiast, Self-Hosting">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="El Fill — Linux, Self-Hosting &amp; Projects">
+  <meta name="twitter:description" content="Explore my Hyprland setup, Telegram bots and Steam dashboard, and find me online.">
+  <meta name="twitter:image" content="https://elfillos.xyz/assets/og.png">
   <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -55,14 +73,67 @@
   </section>
 
 
-  <!-- PC CARD -->
-  <section class="about-section">
+  <!-- TELEGRAM BOT -->
+  <section class="bot-section">
     <div class="card reveal">
-      <span class="card-label">// my toasters</span>
-      <p>My daily setup runs on a Ryzen 3 1200, and my audio gear of choice is the Moondrop Chu II. When I’m not doing something useful (or not so useful), I’m usually working on some small project that slowly drives me insane.</p>
+      <h2 class="card-label">// video downloader</h2>
+      <p>I could’ve just used yt-dlp. Naturally, I built a Telegram bot around it. Send it a YouTube or TikTok link and it’ll send you the video.</p>
+      <a class="bot-link" href="https://t.me/elfilosxyzbot" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <use href="#telegram-icon"></use>
+        </svg>
+        Open in Telegram
+      </a>
     </div>
   </section>
 
+
+  <!-- FEATURED PROJECTS -->
+  <section class="projects-section">
+    <h2 class="reveal">Featured Projects</h2>
+    <div class="projects-grid">
+
+      <a class="project-card reveal" href="https://github.com/Fillos-A98/Purple-Hypr-Rise" target="_blank" rel="noopener">
+        <h3>PurpleHyprRice</h3>
+        <p>My purple Arch Linux desktop with custom Waybar modules and matching terminal themes.</p>
+        <div class="project-meta">
+          <span>Hyprland</span>
+          <span>Waybar</span>
+          GitHub ↗
+        </div>
+      </a>
+
+      <a class="project-card reveal" href="https://github.com/Fillos-A98/Hexora.ultimate" target="_blank" rel="noopener">
+        <h3>HEXORA.ultimate</h3>
+        <p>Replace filenames with 16 random hex digits and keep the original extensions.</p>
+        <div class="project-meta">
+          <span>Python</span>
+          <span>Linux</span>
+          GitHub ↗
+        </div>
+      </a>
+
+      <a class="project-card reveal" href="https://github.com/Fillos-A98/tg-video-downloader" target="_blank" rel="noopener">
+        <h3>Video Sound Downloader</h3>
+        <p>Send a link to a Telegram bot and get a video or a SoundCloud track as an MP3.</p>
+        <div class="project-meta">
+          <span>Python</span>
+          <span>yt-dlp</span>
+          GitHub ↗
+        </div>
+      </a>
+
+      <a class="project-card reveal" href="https://github.com/Fillos-A98/SteamMonitoring" target="_blank" rel="noopener">
+        <h3>Steam Dashboard</h3>
+        <p>Track my Steam playtime, see my most played games and compare years.</p>
+        <div class="project-meta">
+          <span>JavaScript</span>
+          <span>Python</span>
+          GitHub ↗
+        </div>
+      </a>
+    </div>
+  </section>
 
   <!-- SOCIALS -->
   <section class="socials-section">
@@ -84,7 +155,7 @@
       <a class="social-card reveal" href="https://t.me/idkwurh" target="_blank" rel="noopener">
         <div class="social-icon">
           <svg viewBox="0 0 24 24" fill="#C5A6F7">
-            <path
+            <path id="telegram-icon"
               d="M21.5 3.5 2.9 10.9c-1.2.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.8-.4l2.1-2 4.4 3.2c.8.5 1.4.2 1.6-.7l2.9-13.7c.3-1.1-.4-1.6-1.1-1.2zM8.4 14.3l9-5.7c.4-.3.8-.1.5.2l-7.3 6.6-.3 2.9-.2-.1z" />
           </svg>
         </div>
@@ -147,7 +218,7 @@
 
     // stagger social cards
     document.querySelectorAll('.social-card').forEach((el, i) => {
-      el.style.transitionDelay = (i * 0.07) + 's';
+      el.style.setProperty('--reveal-delay', (i * 0.07) + 's');
     });
   </script>
 
